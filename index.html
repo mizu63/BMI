@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex justify-center items-center bg-gray-600 min-h-screen">
+
+    <div class="bg-gray-800 text-white text-center w-[250px] p-6 rounded-3xl shadow-xl">
+        <h1 class="text-2xl font-bold mb-4">BMI Calculator</h1>
+        <input class="bg-gray-100 text-gray-900 rounded-2xl w-full p-2 mb-3 " 
+               id="weight" type="number" placeholder="Enter your weight (kg)">
+        <input class="bg-gray-100 text-gray-900 rounded-2xl w-full p-2 mb-4 " 
+               id="height" type="number" placeholder="Enter your height (cm)">
+        <button class="w-full p-2 bg-blue-500 hover:bg-blue-600 rounded-2xl font-semibold transition-colors">Calculate</button>
+        <h2 class="mt-4 text-lg" id="result"></h2>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
